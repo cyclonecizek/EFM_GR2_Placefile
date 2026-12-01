@@ -2,21 +2,21 @@ Title: MERLIN CG / trailing 15 min
 RefreshSeconds: 60
 Threshold: 999
 Font: 1, 13, 1, "Arial"
-; Generated UTC: 2026-12-01T15:55:00
+; Generated UTC: 2026-12-01T15:57:00
 ; Gold CG crosses match LaunchWeatherReplay. Counts are detections, not flashes.
-TimeRange: 2026-12-01T14:55:00 2026-12-01T15:01:13
+TimeRange: 2026-12-01T14:57:00 2026-12-01T15:01:13
 Color: 255 210 80
 Text: 27.5797222, -82.6472222, 1, "+", "CG detection / 2026-12-01T14:46:13.1893703Z / signal strength -105.8 (source units)"
-TimeRange: 2026-12-01T14:55:00 2026-12-01T15:02:49
+TimeRange: 2026-12-01T14:57:00 2026-12-01T15:02:49
 Color: 255 210 80
 Text: 27.6955556, -82.4255556, 1, "+", "CG detection / 2026-12-01T14:47:49.0338446Z / signal strength -67.8 (source units)"
-TimeRange: 2026-12-01T14:55:00 2026-12-01T15:05:19
+TimeRange: 2026-12-01T14:57:00 2026-12-01T15:05:19
 Color: 255 210 80
 Text: 27.5086111, -82.6300000, 1, "+", "CG detection / 2026-12-01T14:50:19.5108938Z / signal strength -127.6 (source units)"
-TimeRange: 2026-12-01T14:55:00 2026-12-01T15:05:19
+TimeRange: 2026-12-01T14:57:00 2026-12-01T15:05:19
 Color: 255 210 80
 Text: 27.4794444, -82.6938889, 1, "+", "CG detection / 2026-12-01T14:50:19.6288628Z / signal strength -62.9 (source units)"
-TimeRange: 2026-12-01T14:55:41 2026-12-01T15:10:40
+TimeRange: 2026-12-01T14:57:00 2026-12-01T15:10:40
 Color: 255 210 80
 Text: 27.4530556, -82.7716667, 1, "+", "CG detection / 2026-12-01T14:55:40.8513270Z / signal strength -96.2 (source units)"
 TimeRange: 2026-12-01T14:58:38 2026-12-01T15:13:37
@@ -172,3 +172,24 @@ Text: 28.1425000, -81.9902778, 1, "+", "CG detection / 2026-12-01T15:54:05.46109
 TimeRange: 2026-12-01T15:54:40 2026-12-01T16:09:39
 Color: 255 210 80
 Text: 28.0361111, -82.1705556, 1, "+", "CG detection / 2026-12-01T15:54:39.6854620Z / signal strength -26.3 (source units)"
+TimeRange: 2026-12-01T15:55:05 2026-12-01T16:10:04
+Color: 255 210 80
+Text: 28.1486111, -81.9927778, 1, "+", "CG detection / 2026-12-01T15:55:04.4398308Z / signal strength 18.4 (source units)"
+TimeRange: 2026-12-01T15:55:15 2026-12-01T16:10:14
+Color: 255 210 80
+Text: 27.7675000, -82.7772222, 1, "+", "CG detection / 2026-12-01T15:55:14.8915222Z / signal strength -69.0 (source units)"
+TimeRange: 2026-12-01T15:55:50 2026-12-01T16:10:49
+Color: 255 210 80
+Text: 27.7700000, -82.8402778, 1, "+", "CG detection / 2026-12-01T15:55:49.2995958Z / signal strength -57.9 (source units)"
+TimeRange: 2026-12-01T15:56:10 2026-12-01T16:11:09
+Color: 255 210 80
+Text: 28.1308333, -82.0108333, 1, "+", "CG detection / 2026-12-01T15:56:09.6659884Z / signal strength -39.5 (source units)"
+TimeRange: 2026-12-01T15:56:10 2026-12-01T16:11:09
+Color: 255 210 80
+Text: 28.1311111, -82.0108333, 1, "+", "CG detection / 2026-12-01T15:56:09.6975664Z / signal strength -27.4 (source units)"
+TimeRange: 2026-12-01T15:56:10 2026-12-01T16:11:09
+Color: 255 210 80
+Text: 28.1350000, -81.9861111, 1, "+", "CG detection / 2026-12-01T15:56:09.7432724Z / signal strength -17.2 (source units)"
+TimeRange: 2026-12-01T15:56:24 2026-12-01T16:11:23
+Color: 255 210 80
+Text: 28.0766667, -82.0286111, 1, "+", "CG detection / 2026-12-01T15:56:23.4347973Z / signal strength 166.7 (source units)"
