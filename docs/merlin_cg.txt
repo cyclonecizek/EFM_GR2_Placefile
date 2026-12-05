@@ -2,21 +2,21 @@ Title: MERLIN CG / trailing 15 min
 RefreshSeconds: 60
 Threshold: 999
 Font: 1, 13, 1, "Arial"
-; Generated UTC: 2026-12-05T07:39:00
+; Generated UTC: 2026-12-05T07:41:00
 ; Gold CG crosses match LaunchWeatherReplay. Counts are detections, not flashes.
-TimeRange: 2026-12-05T06:39:00 2026-12-05T06:44:27
+TimeRange: 2026-12-05T06:41:00 2026-12-05T06:44:27
 Color: 255 210 80
 Text: 29.7983333, -82.2363889, 1, "+", "CG detection / 2026-12-05T06:29:27.0719561Z / signal strength -154.3 (source units)"
-TimeRange: 2026-12-05T06:39:00 2026-12-05T06:45:47
+TimeRange: 2026-12-05T06:41:00 2026-12-05T06:45:47
 Color: 255 210 80
 Text: 29.8547222, -82.0813889, 1, "+", "CG detection / 2026-12-05T06:30:47.2815782Z / signal strength -96.2 (source units)"
-TimeRange: 2026-12-05T06:39:00 2026-12-05T06:46:41
+TimeRange: 2026-12-05T06:41:00 2026-12-05T06:46:41
 Color: 255 210 80
 Text: 29.8369444, -82.2302778, 1, "+", "CG detection / 2026-12-05T06:31:41.5953892Z / signal strength -104.3 (source units)"
-TimeRange: 2026-12-05T06:39:00 2026-12-05T06:51:30
+TimeRange: 2026-12-05T06:41:00 2026-12-05T06:51:30
 Color: 255 210 80
 Text: 29.8563889, -82.1022222, 1, "+", "CG detection / 2026-12-05T06:36:30.9069039Z / signal strength -82.4 (source units)"
-TimeRange: 2026-12-05T06:40:52 2026-12-05T06:55:51
+TimeRange: 2026-12-05T06:41:00 2026-12-05T06:55:51
 Color: 255 210 80
 Text: 30.1111111, -81.8597222, 1, "+", "CG detection / 2026-12-05T06:40:51.7734454Z / signal strength -100.6 (source units)"
 TimeRange: 2026-12-05T06:41:41 2026-12-05T06:56:40
@@ -157,3 +157,6 @@ Text: 29.5844444, -81.8922222, 1, "+", "CG detection / 2026-12-05T07:27:58.98051
 TimeRange: 2026-12-05T07:38:57 2026-12-05T07:53:56
 Color: 255 210 80
 Text: 29.7922222, -81.9350000, 1, "+", "CG detection / 2026-12-05T07:38:56.6049398Z / signal strength -55.4 (source units)"
+TimeRange: 2026-12-05T07:39:48 2026-12-05T07:54:47
+Color: 255 210 80
+Text: 29.9125000, -81.8663889, 1, "+", "CG detection / 2026-12-05T07:39:47.6850278Z / signal strength -76.7 (source units)"
