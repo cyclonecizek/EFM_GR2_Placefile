@@ -2,9 +2,9 @@ Title: MERLIN CG / trailing 15 min
 RefreshSeconds: 60
 Threshold: 999
 Font: 1, 13, 1, "Arial"
-; Generated UTC: 2026-12-05T06:47:00
+; Generated UTC: 2026-12-05T06:48:00
 ; Gold CG crosses match LaunchWeatherReplay. Counts are detections, not flashes.
-TimeRange: 2026-12-05T05:47:00 2026-12-05T06:00:12
+TimeRange: 2026-12-05T05:48:00 2026-12-05T06:00:12
 Color: 255 210 80
 Text: 29.7561111, -82.3227778, 1, "+", "CG detection / 2026-12-05T05:45:12.2684530Z / signal strength -73.0 (source units)"
 TimeRange: 2026-12-05T05:48:36 2026-12-05T06:03:35
@@ -106,3 +106,6 @@ Text: 29.6177778, -82.1186111, 1, "+", "CG detection / 2026-12-05T06:43:13.89959
 TimeRange: 2026-12-05T06:46:55 2026-12-05T07:01:54
 Color: 255 210 80
 Text: 29.8108333, -82.1161111, 1, "+", "CG detection / 2026-12-05T06:46:54.3956773Z / signal strength -49.6 (source units)"
+TimeRange: 2026-12-05T06:48:00 2026-12-05T07:02:59
+Color: 255 210 80
+Text: 29.5911111, -82.1625000, 1, "+", "CG detection / 2026-12-05T06:47:59.4762273Z / signal strength -51.7 (source units)"
