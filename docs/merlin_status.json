@@ -1,21 +1,21 @@
 {
-  "generated_utc": "2026-12-14T13:32:00+00:00",
-  "window_start_utc": "2026-12-14T12:17:00+00:00",
+  "generated_utc": "2026-12-14T13:33:00+00:00",
+  "window_start_utc": "2026-12-14T12:18:00+00:00",
   "trail_minutes": 15,
   "history_minutes": 60,
   "source": "MERLIN C2C/C2G APIs",
   "feeds": {
     "c2c": {
-      "records": 2712,
+      "records": 2785,
       "rejected": 0,
-      "newest_event_utc": "2026-12-14T13:31:59.471000+00:00",
-      "current_window_records": 607
+      "newest_event_utc": "2026-12-14T13:32:56.977500+00:00",
+      "current_window_records": 622
     },
     "c2g": {
-      "records": 51,
+      "records": 62,
       "rejected": 0,
-      "newest_event_utc": "2026-12-14T13:31:47.060364+00:00",
-      "current_window_records": 36
+      "newest_event_utc": "2026-12-14T13:32:56.516127+00:00",
+      "current_window_records": 47
     }
   }
 }
