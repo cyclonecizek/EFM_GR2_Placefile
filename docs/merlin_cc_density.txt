@@ -3,24 +3,10 @@ RefreshSeconds: 60
 Threshold: 999
 Font: 2, 10, 0, "Wingdings"
 Font: 3, 12, 0, "Wingdings"
-; Generated UTC: 2026-12-15T02:22:00
+; Generated UTC: 2026-12-15T02:24:00
 ; One opaque outlined dot per occupied cell; no on-map caption.
 ; Counts are detection records, not flashes. Minute T counts [T-trail,T).
 ; Blue 1-4, cyan 5-19, green 20-49, yellow 50-99, orange 100-249, red 250+.
-TimeRange: 2026-12-15T01:22:00 2026-12-15T01:23:00
-Object: 28.5404694, -81.5568147
-Color: 15 20 25
-Text: 0, 0, 3, "l"
-Color: 50 120 240
-Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T01:22:00Z"
-End:
-TimeRange: 2026-12-15T01:23:00 2026-12-15T01:24:00
-Object: 28.5404694, -81.5568147
-Color: 15 20 25
-Text: 0, 0, 3, "l"
-Color: 50 120 240
-Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T01:23:00Z"
-End:
 TimeRange: 2026-12-15T01:24:00 2026-12-15T01:25:00
 Object: 28.5404694, -81.5568147
 Color: 15 20 25
@@ -2950,6 +2936,12 @@ Color: 50 120 240
 Text: 0, 0, 2, "l", "2 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:23:00Z"
 End:
 TimeRange: 2026-12-15T02:24:00 2026-12-15T02:25:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:24:00Z"
+End:
 Object: 28.2976528, -81.9252140
 Color: 15 20 25
 Text: 0, 0, 3, "l"
@@ -3047,6 +3039,12 @@ Color: 50 120 240
 Text: 0, 0, 2, "l", "2 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:24:00Z"
 End:
 TimeRange: 2026-12-15T02:25:00 2026-12-15T02:26:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:25:00Z"
+End:
 Object: 28.2976528, -81.9252140
 Color: 15 20 25
 Text: 0, 0, 3, "l"
@@ -3144,6 +3142,12 @@ Color: 50 120 240
 Text: 0, 0, 2, "l", "2 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:25:00Z"
 End:
 TimeRange: 2026-12-15T02:26:00 2026-12-15T02:27:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:26:00Z"
+End:
 Object: 28.2976528, -81.9252140
 Color: 15 20 25
 Text: 0, 0, 3, "l"
@@ -3241,6 +3245,12 @@ Color: 50 120 240
 Text: 0, 0, 2, "l", "2 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:26:00Z"
 End:
 TimeRange: 2026-12-15T02:27:00 2026-12-15T02:28:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:27:00Z"
+End:
 Object: 28.2976528, -81.9252140
 Color: 15 20 25
 Text: 0, 0, 3, "l"
@@ -3338,6 +3348,12 @@ Color: 50 120 240
 Text: 0, 0, 2, "l", "2 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:27:00Z"
 End:
 TimeRange: 2026-12-15T02:28:00 2026-12-15T02:29:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:28:00Z"
+End:
 Object: 28.2976528, -81.9252140
 Color: 15 20 25
 Text: 0, 0, 3, "l"
@@ -3435,6 +3451,12 @@ Color: 50 120 240
 Text: 0, 0, 2, "l", "2 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:28:00Z"
 End:
 TimeRange: 2026-12-15T02:29:00 2026-12-15T02:30:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:29:00Z"
+End:
 Object: 28.2976528, -81.9252140
 Color: 15 20 25
 Text: 0, 0, 3, "l"
@@ -3532,6 +3554,12 @@ Color: 50 120 240
 Text: 0, 0, 2, "l", "2 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:29:00Z"
 End:
 TimeRange: 2026-12-15T02:30:00 2026-12-15T02:31:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:30:00Z"
+End:
 Object: 28.2976528, -81.9252140
 Color: 15 20 25
 Text: 0, 0, 3, "l"
@@ -3629,6 +3657,12 @@ Color: 50 120 240
 Text: 0, 0, 2, "l", "2 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:30:00Z"
 End:
 TimeRange: 2026-12-15T02:31:00 2026-12-15T02:32:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:31:00Z"
+End:
 Object: 28.2976528, -81.9252140
 Color: 15 20 25
 Text: 0, 0, 3, "l"
@@ -3726,6 +3760,12 @@ Color: 50 120 240
 Text: 0, 0, 2, "l", "2 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:31:00Z"
 End:
 TimeRange: 2026-12-15T02:32:00 2026-12-15T02:33:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:32:00Z"
+End:
 Object: 28.2976528, -81.9252140
 Color: 15 20 25
 Text: 0, 0, 3, "l"
@@ -3823,6 +3863,12 @@ Color: 50 120 240
 Text: 0, 0, 2, "l", "2 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:32:00Z"
 End:
 TimeRange: 2026-12-15T02:33:00 2026-12-15T02:34:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:33:00Z"
+End:
 Object: 28.2976528, -81.9252140
 Color: 15 20 25
 Text: 0, 0, 3, "l"
@@ -3834,4 +3880,39 @@ Color: 15 20 25
 Text: 0, 0, 3, "l"
 Color: 50 120 240
 Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:33:00Z"
+End:
+TimeRange: 2026-12-15T02:34:00 2026-12-15T02:35:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:34:00Z"
+End:
+TimeRange: 2026-12-15T02:35:00 2026-12-15T02:36:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:35:00Z"
+End:
+TimeRange: 2026-12-15T02:36:00 2026-12-15T02:37:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:36:00Z"
+End:
+TimeRange: 2026-12-15T02:37:00 2026-12-15T02:38:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:37:00Z"
+End:
+TimeRange: 2026-12-15T02:38:00 2026-12-15T02:39:00
+Object: 27.6141688, -82.4675795
+Color: 15 20 25
+Text: 0, 0, 3, "l"
+Color: 50 120 240
+Text: 0, 0, 2, "l", "1 CC detection records / approximately 1 km cell / trailing 15 min / 2026-12-15T02:38:00Z"
 End:
