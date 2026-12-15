@@ -2,21 +2,21 @@ Title: MERLIN CG / trailing 15 min
 RefreshSeconds: 60
 Threshold: 999
 Font: 1, 13, 1, "Arial"
-; Generated UTC: 2026-12-15T08:49:00
+; Generated UTC: 2026-12-15T08:51:00
 ; Gold CG crosses match LaunchWeatherReplay. Counts are detections, not flashes.
-TimeRange: 2026-12-15T07:49:00 2026-12-15T07:54:32
+TimeRange: 2026-12-15T07:51:00 2026-12-15T07:54:32
 Color: 255 210 80
 Text: 28.6925000, -79.0661111, 1, "+", "CG detection / 2026-12-15T07:39:32.5275895Z / signal strength -83.9 (source units)"
-TimeRange: 2026-12-15T07:49:00 2026-12-15T07:56:26
+TimeRange: 2026-12-15T07:51:00 2026-12-15T07:56:26
 Color: 255 210 80
 Text: 28.7744444, -78.9808333, 1, "+", "CG detection / 2026-12-15T07:41:26.8149637Z / signal strength -69.7 (source units)"
-TimeRange: 2026-12-15T07:49:00 2026-12-15T07:58:52
+TimeRange: 2026-12-15T07:51:00 2026-12-15T07:58:52
 Color: 255 210 80
 Text: 27.6113889, -81.4805556, 1, "+", "CG detection / 2026-12-15T07:43:52.0601539Z / signal strength 27.3 (source units)"
-TimeRange: 2026-12-15T07:49:01 2026-12-15T08:04:00
+TimeRange: 2026-12-15T07:51:00 2026-12-15T08:04:00
 Color: 255 210 80
 Text: 28.8630556, -78.9277778, 1, "+", "CG detection / 2026-12-15T07:49:00.9795384Z / signal strength -88.7 (source units)"
-TimeRange: 2026-12-15T07:49:02 2026-12-15T08:04:01
+TimeRange: 2026-12-15T07:51:00 2026-12-15T08:04:01
 Color: 255 210 80
 Text: 28.8563889, -78.9577778, 1, "+", "CG detection / 2026-12-15T07:49:01.0589197Z / signal strength -56.4 (source units)"
 TimeRange: 2026-12-15T07:51:22 2026-12-15T08:06:21
@@ -91,3 +91,6 @@ Text: 27.5519444, -79.1061111, 1, "+", "CG detection / 2026-12-15T08:36:04.94457
 TimeRange: 2026-12-15T08:46:26 2026-12-15T09:01:25
 Color: 255 210 80
 Text: 27.8972222, -79.1408333, 1, "+", "CG detection / 2026-12-15T08:46:25.5748020Z / signal strength -39.6 (source units)"
+TimeRange: 2026-12-15T08:50:04 2026-12-15T09:05:03
+Color: 255 210 80
+Text: 27.9288889, -79.0855556, 1, "+", "CG detection / 2026-12-15T08:50:03.5095273Z / signal strength -61.3 (source units)"
