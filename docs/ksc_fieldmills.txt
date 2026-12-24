@@ -9,167 +9,167 @@ Font: 1, 12, 1, "Arial"
 ; green <500 V/m; yellow 500-999 V/m; red >=1000 V/m.
 ; These colors are NOT official launch/lightning criteria.
 Object: 28.70363000, -80.66856000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM01\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM01\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM01\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM01\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.68754000, -80.71951000
-Icon: 0, 0, 0, 1, 2, "KSC Electric Field Mill FM02\n1-min Mean: -997 V/m (-0.997 kV/m)\nAbsolute EF: 997 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
-Color: 255 205 25
-Text: -18, -34, 1, "-997", "KSC Electric Field Mill FM02\n1-min Mean: -997 V/m (-0.997 kV/m)\nAbsolute EF: 997 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM02\n1-min Mean: -1380 V/m (-1.380 kV/m)\nAbsolute EF: 1380 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Color: 255 55 55
+Text: -18, -34, 1, "-1380", "KSC Electric Field Mill FM02\n1-min Mean: -1380 V/m (-1.380 kV/m)\nAbsolute EF: 1380 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.66433000, -80.63912000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM04\n1-min Mean: +47 V/m (+0.047 kV/m)\nAbsolute EF: 47 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM04\n1-min Mean: +137 V/m (+0.137 kV/m)\nAbsolute EF: 137 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "+47", "KSC Electric Field Mill FM04\n1-min Mean: +47 V/m (+0.047 kV/m)\nAbsolute EF: 47 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+137", "KSC Electric Field Mill FM04\n1-min Mean: +137 V/m (+0.137 kV/m)\nAbsolute EF: 137 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.65818000, -80.69935000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM05\n1-min Mean: -1332 V/m (-1.332 kV/m)\nAbsolute EF: 1332 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM05\n1-min Mean: -1062 V/m (-1.062 kV/m)\nAbsolute EF: 1062 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "-1332", "KSC Electric Field Mill FM05\n1-min Mean: -1332 V/m (-1.332 kV/m)\nAbsolute EF: 1332 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-1062", "KSC Electric Field Mill FM05\n1-min Mean: -1062 V/m (-1.062 kV/m)\nAbsolute EF: 1062 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.64397000, -80.66638000
-Icon: 0, 0, 0, 1, 2, "KSC Electric Field Mill FM06\n1-min Mean: +820 V/m (+0.820 kV/m)\nAbsolute EF: 820 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
-Color: 255 205 25
-Text: -18, -34, 1, "+820", "KSC Electric Field Mill FM06\n1-min Mean: +820 V/m (+0.820 kV/m)\nAbsolute EF: 820 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM06\n1-min Mean: -1796 V/m (-1.796 kV/m)\nAbsolute EF: 1796 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Color: 255 55 55
+Text: -18, -34, 1, "-1796", "KSC Electric Field Mill FM06\n1-min Mean: -1796 V/m (-1.796 kV/m)\nAbsolute EF: 1796 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.64237000, -80.74761000
-Icon: 0, 0, 0, 1, 2, "KSC Electric Field Mill FM07\n1-min Mean: -953 V/m (-0.953 kV/m)\nAbsolute EF: 953 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
-Color: 255 205 25
-Text: -18, -34, 1, "-953", "KSC Electric Field Mill FM07\n1-min Mean: -953 V/m (-0.953 kV/m)\nAbsolute EF: 953 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM07\n1-min Mean: -1215 V/m (-1.215 kV/m)\nAbsolute EF: 1215 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Color: 255 55 55
+Text: -18, -34, 1, "-1215", "KSC Electric Field Mill FM07\n1-min Mean: -1215 V/m (-1.215 kV/m)\nAbsolute EF: 1215 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.63887000, -80.62253000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM08\n1-min Mean: -3769 V/m (-3.769 kV/m)\nAbsolute EF: 3769 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM08\n1-min Mean: -1748 V/m (-1.748 kV/m)\nAbsolute EF: 1748 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "-3769", "KSC Electric Field Mill FM08\n1-min Mean: -3769 V/m (-3.769 kV/m)\nAbsolute EF: 3769 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-1748", "KSC Electric Field Mill FM08\n1-min Mean: -1748 V/m (-1.748 kV/m)\nAbsolute EF: 1748 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.62141000, -80.60797000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM09\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM09\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM09\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM09\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.62412000, -80.70151000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM10\n1-min Mean: -1684 V/m (-1.684 kV/m)\nAbsolute EF: 1684 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM10\n1-min Mean: -1431 V/m (-1.431 kV/m)\nAbsolute EF: 1431 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "-1684", "KSC Electric Field Mill FM10\n1-min Mean: -1684 V/m (-1.684 kV/m)\nAbsolute EF: 1684 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-1431", "KSC Electric Field Mill FM10\n1-min Mean: -1431 V/m (-1.431 kV/m)\nAbsolute EF: 1431 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.60576000, -80.67387000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM11\n1-min Mean: -2041 V/m (-2.041 kV/m)\nAbsolute EF: 2041 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM11\n1-min Mean: -1647 V/m (-1.647 kV/m)\nAbsolute EF: 1647 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "-2041", "KSC Electric Field Mill FM11\n1-min Mean: -2041 V/m (-2.041 kV/m)\nAbsolute EF: 2041 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-1647", "KSC Electric Field Mill FM11\n1-min Mean: -1647 V/m (-1.647 kV/m)\nAbsolute EF: 1647 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.60226000, -80.64093000
-Icon: 0, 0, 0, 1, 2, "KSC Electric Field Mill FM12\n1-min Mean: +782 V/m (+0.782 kV/m)\nAbsolute EF: 782 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
-Color: 255 205 25
-Text: -18, -34, 1, "+782", "KSC Electric Field Mill FM12\n1-min Mean: +782 V/m (+0.782 kV/m)\nAbsolute EF: 782 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM12\n1-min Mean: -1063 V/m (-1.063 kV/m)\nAbsolute EF: 1063 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Color: 255 55 55
+Text: -18, -34, 1, "-1063", "KSC Electric Field Mill FM12\n1-min Mean: -1063 V/m (-1.063 kV/m)\nAbsolute EF: 1063 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 24.32590000, -82.50151000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM13\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM13\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM13\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM13\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.57852000, -80.60858000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM14\n1-min Mean: +1853 V/m (+1.853 kV/m)\nAbsolute EF: 1853 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM14\n1-min Mean: +1385 V/m (+1.385 kV/m)\nAbsolute EF: 1385 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "+1853", "KSC Electric Field Mill FM14\n1-min Mean: +1853 V/m (+1.853 kV/m)\nAbsolute EF: 1853 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+1385", "KSC Electric Field Mill FM14\n1-min Mean: +1385 V/m (+1.385 kV/m)\nAbsolute EF: 1385 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.57675000, -80.64310000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM15\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM15\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM15\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM15\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.57529000, -80.57310000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM16\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM16\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM16\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM16\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.56204000, -80.67002000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM17\n1-min Mean: -1293 V/m (-1.293 kV/m)\nAbsolute EF: 1293 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM17\n1-min Mean: -1209 V/m (-1.209 kV/m)\nAbsolute EF: 1209 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "-1293", "KSC Electric Field Mill FM17\n1-min Mean: -1293 V/m (-1.293 kV/m)\nAbsolute EF: 1293 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-1209", "KSC Electric Field Mill FM17\n1-min Mean: -1209 V/m (-1.209 kV/m)\nAbsolute EF: 1209 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.55517000, -80.70211000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM18\n1-min Mean: -1756 V/m (-1.756 kV/m)\nAbsolute EF: 1756 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM18\n1-min Mean: -1594 V/m (-1.594 kV/m)\nAbsolute EF: 1594 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "-1756", "KSC Electric Field Mill FM18\n1-min Mean: -1756 V/m (-1.756 kV/m)\nAbsolute EF: 1756 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-1594", "KSC Electric Field Mill FM18\n1-min Mean: -1594 V/m (-1.594 kV/m)\nAbsolute EF: 1594 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.54948000, -80.62038000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM19\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM19\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM19\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM19\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.54170000, -80.64443000
-Icon: 0, 0, 0, 1, 2, "KSC Electric Field Mill FM20\n1-min Mean: -983 V/m (-0.983 kV/m)\nAbsolute EF: 983 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
-Color: 255 205 25
-Text: -18, -34, 1, "-983", "KSC Electric Field Mill FM20\n1-min Mean: -983 V/m (-0.983 kV/m)\nAbsolute EF: 983 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM20\n1-min Mean: -1571 V/m (-1.571 kV/m)\nAbsolute EF: 1571 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Color: 255 55 55
+Text: -18, -34, 1, "-1571", "KSC Electric Field Mill FM20\n1-min Mean: -1571 V/m (-1.571 kV/m)\nAbsolute EF: 1571 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.52575000, -80.62209000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM21\n1-min Mean: -271 V/m (-0.271 kV/m)\nAbsolute EF: 271 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM21\n1-min Mean: -475 V/m (-0.475 kV/m)\nAbsolute EF: 475 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "-271", "KSC Electric Field Mill FM21\n1-min Mean: -271 V/m (-0.271 kV/m)\nAbsolute EF: 271 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-475", "KSC Electric Field Mill FM21\n1-min Mean: -475 V/m (-0.475 kV/m)\nAbsolute EF: 475 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.50692000, -80.69359000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM22\n1-min Mean: -1334 V/m (-1.334 kV/m)\nAbsolute EF: 1334 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM22\n1-min Mean: -1402 V/m (-1.402 kV/m)\nAbsolute EF: 1402 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "-1334", "KSC Electric Field Mill FM22\n1-min Mean: -1334 V/m (-1.334 kV/m)\nAbsolute EF: 1334 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-1402", "KSC Electric Field Mill FM22\n1-min Mean: -1402 V/m (-1.402 kV/m)\nAbsolute EF: 1402 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.47676000, -80.67485000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM24\n1-min Mean: -354 V/m (-0.354 kV/m)\nAbsolute EF: 354 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM24\n1-min Mean: +195 V/m (+0.195 kV/m)\nAbsolute EF: 195 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "-354", "KSC Electric Field Mill FM24\n1-min Mean: -354 V/m (-0.354 kV/m)\nAbsolute EF: 354 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+195", "KSC Electric Field Mill FM24\n1-min Mean: +195 V/m (+0.195 kV/m)\nAbsolute EF: 195 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.42473000, -80.66379000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM25\n1-min Mean: -369 V/m (-0.369 kV/m)\nAbsolute EF: 369 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
-Color: 40 220 70
-Text: -18, -34, 1, "-369", "KSC Electric Field Mill FM25\n1-min Mean: -369 V/m (-0.369 kV/m)\nAbsolute EF: 369 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM25\n1-min Mean: -1309 V/m (-1.309 kV/m)\nAbsolute EF: 1309 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Color: 255 55 55
+Text: -18, -34, 1, "-1309", "KSC Electric Field Mill FM25\n1-min Mean: -1309 V/m (-1.309 kV/m)\nAbsolute EF: 1309 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.54937000, -80.56698000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM26\n1-min Mean: -454 V/m (-0.454 kV/m)\nAbsolute EF: 454 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM26\n1-min Mean: -236 V/m (-0.236 kV/m)\nAbsolute EF: 236 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "-454", "KSC Electric Field Mill FM26\n1-min Mean: -454 V/m (-0.454 kV/m)\nAbsolute EF: 454 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-236", "KSC Electric Field Mill FM26\n1-min Mean: -236 V/m (-0.236 kV/m)\nAbsolute EF: 236 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.50308000, -80.55812000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM27\n1-min Mean: -7 V/m (-0.007 kV/m)\nAbsolute EF: 7 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM27\n1-min Mean: -433 V/m (-0.433 kV/m)\nAbsolute EF: 433 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "-7", "KSC Electric Field Mill FM27\n1-min Mean: -7 V/m (-0.007 kV/m)\nAbsolute EF: 7 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-433", "KSC Electric Field Mill FM27\n1-min Mean: -433 V/m (-0.433 kV/m)\nAbsolute EF: 433 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.46023000, -80.52722000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM28\n1-min Mean: -1021 V/m (-1.021 kV/m)\nAbsolute EF: 1021 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM28\n1-min Mean: -1359 V/m (-1.359 kV/m)\nAbsolute EF: 1359 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "-1021", "KSC Electric Field Mill FM28\n1-min Mean: -1021 V/m (-1.021 kV/m)\nAbsolute EF: 1021 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-1359", "KSC Electric Field Mill FM28\n1-min Mean: -1359 V/m (-1.359 kV/m)\nAbsolute EF: 1359 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.46256000, -80.58355000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM29\n1-min Mean: -2834 V/m (-2.834 kV/m)\nAbsolute EF: 2834 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM29\n1-min Mean: -3547 V/m (-3.547 kV/m)\nAbsolute EF: 3547 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "-2834", "KSC Electric Field Mill FM29\n1-min Mean: -2834 V/m (-2.834 kV/m)\nAbsolute EF: 2834 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-3547", "KSC Electric Field Mill FM29\n1-min Mean: -3547 V/m (-3.547 kV/m)\nAbsolute EF: 3547 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.47511000, -80.55841000
-Icon: 0, 0, 0, 1, 2, "KSC Electric Field Mill FM30\n1-min Mean: -974 V/m (-0.974 kV/m)\nAbsolute EF: 974 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
-Color: 255 205 25
-Text: -18, -34, 1, "-974", "KSC Electric Field Mill FM30\n1-min Mean: -974 V/m (-0.974 kV/m)\nAbsolute EF: 974 V/m\nCategory: YELLOW\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM30\n1-min Mean: -2150 V/m (-2.150 kV/m)\nAbsolute EF: 2150 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Color: 255 55 55
+Text: -18, -34, 1, "-2150", "KSC Electric Field Mill FM30\n1-min Mean: -2150 V/m (-2.150 kV/m)\nAbsolute EF: 2150 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.42033000, -80.59115000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM31\n1-min Mean: -3069 V/m (-3.069 kV/m)\nAbsolute EF: 3069 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM31\n1-min Mean: -3382 V/m (-3.382 kV/m)\nAbsolute EF: 3382 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "-3069", "KSC Electric Field Mill FM31\n1-min Mean: -3069 V/m (-3.069 kV/m)\nAbsolute EF: 3069 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-3382", "KSC Electric Field Mill FM31\n1-min Mean: -3382 V/m (-3.382 kV/m)\nAbsolute EF: 3382 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.43688000, -80.58000000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM32\n1-min Mean: -1415 V/m (-1.415 kV/m)\nAbsolute EF: 1415 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM32\n1-min Mean: -1368 V/m (-1.368 kV/m)\nAbsolute EF: 1368 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "-1415", "KSC Electric Field Mill FM32\n1-min Mean: -1415 V/m (-1.415 kV/m)\nAbsolute EF: 1415 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "-1368", "KSC Electric Field Mill FM32\n1-min Mean: -1368 V/m (-1.368 kV/m)\nAbsolute EF: 1368 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 24.32590000, -82.50151000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM33\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM33\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM33\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM33\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.44982000, -80.56349000
-Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM34\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 1, "KSC Electric Field Mill FM34\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 40 220 70
-Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM34\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+0", "KSC Electric Field Mill FM34\n1-min Mean: +0 V/m (+0.000 kV/m)\nAbsolute EF: 0 V/m\nCategory: GREEN\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: X (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
 Object: 28.60148000, -80.59033000
-Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM35\n1-min Mean: +1219 V/m (+1.219 kV/m)\nAbsolute EF: 1219 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Icon: 0, 0, 0, 1, 3, "KSC Electric Field Mill FM35\n1-min Mean: +2194 V/m (+2.194 kV/m)\nAbsolute EF: 2194 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 Color: 255 55 55
-Text: -18, -34, 1, "+1219", "KSC Electric Field Mill FM35\n1-min Mean: +1219 V/m (+1.219 kV/m)\nAbsolute EF: 1219 V/m\nCategory: RED\nObservation: 2026-12-24 19:47Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
+Text: -18, -34, 1, "+2194", "KSC Electric Field Mill FM35\n1-min Mean: +2194 V/m (+2.194 kV/m)\nAbsolute EF: 2194 V/m\nCategory: RED\nObservation: 2026-12-24 19:48Z\nAge: 1 min\nAPI status flag: none (meaning unconfirmed)\nSource: Live LPLWS one-minute API"
 End:
