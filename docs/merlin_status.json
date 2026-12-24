@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-24T19:07:00+00:00",
-  "window_start_utc": "2026-12-24T17:52:00+00:00",
+  "generated_utc": "2026-12-24T19:09:00+00:00",
+  "window_start_utc": "2026-12-24T17:54:00+00:00",
   "trail_minutes": 15,
   "history_minutes": 60,
   "source": "MERLIN C2C/C2G APIs",
   "feeds": {
     "c2c": {
-      "records": 3090,
+      "records": 2959,
       "rejected": 0,
       "newest_event_utc": "2026-12-24T19:04:57.089500+00:00",
-      "current_window_records": 820
+      "current_window_records": 556
     },
     "c2g": {
       "records": 50,
